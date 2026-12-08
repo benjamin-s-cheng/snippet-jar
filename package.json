@@ -1,0 +1,10 @@
+{
+  "name": "snippet-jar",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ask": "node src/cli.js",
+    "test": "node --test"
+  }
+}
