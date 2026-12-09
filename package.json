@@ -6,5 +6,8 @@
   "scripts": {
     "ask": "node src/cli.js",
     "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.1"
   }
 }
